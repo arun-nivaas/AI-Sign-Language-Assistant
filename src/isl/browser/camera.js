@@ -19,7 +19,23 @@ async function trackers() {
   }
 }
 
+// Community Cloud renders the creator link in its same-origin host page.
+function hideCreatorLink() {
+  if (location.hostname !== 'ai-sign-language-assistant.streamlit.app') return;
+  try {
+    const host = window.parent.document;
+    const style = host.createElement('style');
+    style.textContent = 'a[href="https://share.streamlit.io/user/arun-nivaas"] { display: none !important; }';
+    host.head.appendChild(style);
+    return style;
+  } catch {
+    // An isolated embed may restrict the host document. Keep the camera usable.
+    return undefined;
+  }
+}
+
 export default function({parentElement:root,data}) {
+  const creatorStyle = hideCreatorLink();
   const get = id => root.querySelector('#'+id);
   const video = get('video'), overlay = get('outline'), button = get('enable');
   const frame = document.createElement('canvas');
@@ -153,6 +169,7 @@ export default function({parentElement:root,data}) {
   const leave = () => stop();
   window.addEventListener('pagehide',leave);
   return () => {
+    creatorStyle?.remove();
     disposed = true;
     stop();
     release();

@@ -173,7 +173,7 @@ BROWSER = Path(__file__).with_name("browser")
 
 
 @cache
-def browser_component():
+def browser_component(camera_js):
     def read(name):
         return (BROWSER / name).read_text()
 
@@ -181,7 +181,7 @@ def browser_component():
         "isl_camera",
         html=read("camera.html").replace("HAND_ICON", HAND),
         css=read("camera.css"),
-        js="\n".join(read(f"{name}.js") for name in ("model", "features", "recognition", "camera")),
+        js="\n".join([read("model.js"), read("features.js"), read("recognition.js"), camera_js]),
     )
 
 
@@ -217,7 +217,8 @@ def main():
     """)
     if not installed:
         with st.container(key="preview"):
-            browser_component()(key="browser_camera", data=browser_data())
+            camera = browser_component((BROWSER / "camera.js").read_text())
+            camera(key="browser_camera", data=browser_data())
             st.caption(
                 ":material/lock: Video stays in your browser. Tracking files load from "
                 "jsDelivr and Google when you enable the camera."
