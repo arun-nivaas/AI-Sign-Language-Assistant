@@ -1,0 +1,24 @@
+[browser]
+gatherUsageStats=false
+[server]
+address="127.0.0.1"
+headless=true
+fileWatcherType="none"
+disconnectedSessionTTL=5
+enableAgentApi=false
+[global]
+# Keep the local preview out of the browser's Streamlit message cache.
+minCachedMessageSize=2147483647
+[runner]
+# Keep normal Python GC. Avoid a full heap scan on every preview refresh.
+postScriptGC=false
+
+[theme]
+base="light"
+primaryColor="#6249D8"
+backgroundColor="#F6F6FB"
+secondaryBackgroundColor="#F0EFF8"
+textColor="#201F38"
+borderColor="#DFDFED"
+showWidgetBorder=true
+baseRadius="0.75rem"

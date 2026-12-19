@@ -1,0 +1,18 @@
+[project]
+name="isl"
+version="0.1.0"
+requires-python=">=3.11,<3.12"
+dependencies=["tensorflow==2.21.0","numpy==2.4.6","mediapipe==1.4.0","opencv-contrib-python==5.1.0.95","streamlit==1.68.0","scikit-learn==1.9.1","huggingface-hub==2.7.0","pytest"]
+[project.optional-dependencies]
+gpu=["tensorflow[and-cuda]==2.21.0"]
+[build-system]
+requires=["setuptools>=68"]
+build-backend="setuptools.build_meta"
+[tool.setuptools.packages.find]
+where=["src"]
+[tool.pytest.ini_options]
+addopts="-m 'not integration'"
+markers=["integration: public data checks"]
+
+[tool.setuptools.package-data]
+isl = ["ui.css", "voice/*.wav"]

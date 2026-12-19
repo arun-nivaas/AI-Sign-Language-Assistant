@@ -1,0 +1,1182 @@
+{
+  "version": "isl500-ensemble-86-0-1797567231907967112",
+  "policy": "interactive-v2",
+  "isl500_normal_Stream": {
+    "correct": 21,
+    "wrong": 0,
+    "retry": 3,
+    "total": 24,
+    "accepted": 21,
+    "accepted_accuracy": 1.0,
+    "first_attempt": 0.875,
+    "false_accept": 2,
+    "unknown": 16,
+    "unknown_rate": 0.125,
+    "partial_prompts": 2,
+    "decisions": {
+      "full": 24,
+      "rejected": 16
+    },
+    "extra": 1,
+    "rows": [
+      {
+        "path": "Videos/User005/Doctor__session148__clip009.mp4",
+        "actual": "doctor",
+        "pred": "doctor",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Goodmorning__session166__clip004.mp4",
+        "actual": "goodmorning",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User005/Hello__session152__clip002.mp4",
+        "actual": "hello",
+        "pred": "hello",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Help__session144__clip002.mp4",
+        "actual": "help",
+        "pred": "help",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Medicine__session166__clip007.mp4",
+        "actual": "medicine",
+        "pred": "medicine",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/No__session162__clip014.mp4",
+        "actual": "no",
+        "pred": "no",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Pain__session147__clip004.mp4",
+        "actual": "pain",
+        "pred": "pain",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Please__session117__clip014.mp4",
+        "actual": "please",
+        "pred": "please",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Thankyou__session101__clip015.mp4",
+        "actual": "thankyou",
+        "pred": "thankyou",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Wait__session105__clip000.mp4",
+        "actual": "wait",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User005/Water__session109__clip006.mp4",
+        "actual": "water",
+        "pred": "water",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Yes__session114__clip002.mp4",
+        "actual": "yes",
+        "pred": "yes",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Doctor__session283__clip008.mp4",
+        "actual": "doctor",
+        "pred": "doctor",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Goodmorning__session322__clip005.mp4",
+        "actual": "goodmorning",
+        "pred": "goodmorning",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Hello__session105__clip008.mp4",
+        "actual": "hello",
+        "pred": "hello",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Help__session105__clip009.mp4",
+        "actual": "help",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User012/Medicine__session133__clip003.mp4",
+        "actual": "medicine",
+        "pred": "medicine",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/No__session145__clip005.mp4",
+        "actual": "no",
+        "pred": "no",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Pain__session152__clip001.mp4",
+        "actual": "pain",
+        "pred": "pain",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Please__session159__clip001.mp4",
+        "actual": "please",
+        "pred": "please",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Thankyou__session186__clip000.mp4",
+        "actual": "thankyou",
+        "pred": "thankyou",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Wait__session202__clip003.mp4",
+        "actual": "wait",
+        "pred": "wait",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Water__session208__clip003.mp4",
+        "actual": "water",
+        "pred": "water",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Yes__session213__clip009.mp4",
+        "actual": "yes",
+        "pred": "yes",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Beautiful__session148__clip014.mp4",
+        "actual": "beautiful",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User005/Better__session142__clip003.mp4",
+        "actual": "better",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User005/Book__session118__clip006.mp4",
+        "actual": "book",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User005/Breathe__session118__clip010.mp4",
+        "actual": "breathe",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User005/Careful__session121__clip017.mp4",
+        "actual": "careful",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User005/Deaf__session162__clip011.mp4",
+        "actual": "deaf",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User005/Drink__session121__clip012.mp4",
+        "actual": "drink",
+        "pred": "water",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Eat__session135__clip033.mp4",
+        "actual": "eat",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User012/Beautiful__session285__clip001.mp4",
+        "actual": "beautiful",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User012/Better__session254__clip002.mp4",
+        "actual": "better",
+        "pred": "please",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Book__session225__clip003.mp4",
+        "actual": "book",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User012/Breathe__session226__clip000.mp4",
+        "actual": "breathe",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User012/Careful__session231__clip011.mp4",
+        "actual": "careful",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User012/Deaf__session310__clip002.mp4",
+        "actual": "deaf",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User012/Drink__session231__clip006.mp4",
+        "actual": "drink",
+        "pred": null,
+        "reason": "missed"
+      },
+      {
+        "path": "Videos/User012/Eat__session249__clip004.mp4",
+        "actual": "eat",
+        "pred": null,
+        "reason": "rejected"
+      }
+    ]
+  },
+  "isl500_normal_InteractiveStream": {
+    "correct": 24,
+    "wrong": 0,
+    "retry": 0,
+    "total": 24,
+    "accepted": 24,
+    "accepted_accuracy": 1.0,
+    "first_attempt": 1.0,
+    "false_accept": 2,
+    "unknown": 16,
+    "unknown_rate": 0.125,
+    "partial_prompts": 2,
+    "decisions": {
+      "full": 24,
+      "agreement": 2,
+      "ambiguous": 13
+    },
+    "extra": 0,
+    "rows": [
+      {
+        "path": "Videos/User005/Doctor__session148__clip009.mp4",
+        "actual": "doctor",
+        "pred": "doctor",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Goodmorning__session166__clip004.mp4",
+        "actual": "goodmorning",
+        "pred": "goodmorning",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Hello__session152__clip002.mp4",
+        "actual": "hello",
+        "pred": "hello",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Help__session144__clip002.mp4",
+        "actual": "help",
+        "pred": "help",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Medicine__session166__clip007.mp4",
+        "actual": "medicine",
+        "pred": "medicine",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/No__session162__clip014.mp4",
+        "actual": "no",
+        "pred": "no",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Pain__session147__clip004.mp4",
+        "actual": "pain",
+        "pred": "pain",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Please__session117__clip014.mp4",
+        "actual": "please",
+        "pred": "please",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Thankyou__session101__clip015.mp4",
+        "actual": "thankyou",
+        "pred": "thankyou",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Wait__session105__clip000.mp4",
+        "actual": "wait",
+        "pred": "wait",
+        "reason": "agreement"
+      },
+      {
+        "path": "Videos/User005/Water__session109__clip006.mp4",
+        "actual": "water",
+        "pred": "water",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Yes__session114__clip002.mp4",
+        "actual": "yes",
+        "pred": "yes",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Doctor__session283__clip008.mp4",
+        "actual": "doctor",
+        "pred": "doctor",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Goodmorning__session322__clip005.mp4",
+        "actual": "goodmorning",
+        "pred": "goodmorning",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Hello__session105__clip008.mp4",
+        "actual": "hello",
+        "pred": "hello",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Help__session105__clip009.mp4",
+        "actual": "help",
+        "pred": "help",
+        "reason": "agreement"
+      },
+      {
+        "path": "Videos/User012/Medicine__session133__clip003.mp4",
+        "actual": "medicine",
+        "pred": "medicine",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/No__session145__clip005.mp4",
+        "actual": "no",
+        "pred": "no",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Pain__session152__clip001.mp4",
+        "actual": "pain",
+        "pred": "pain",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Please__session159__clip001.mp4",
+        "actual": "please",
+        "pred": "please",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Thankyou__session186__clip000.mp4",
+        "actual": "thankyou",
+        "pred": "thankyou",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Wait__session202__clip003.mp4",
+        "actual": "wait",
+        "pred": "wait",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Water__session208__clip003.mp4",
+        "actual": "water",
+        "pred": "water",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Yes__session213__clip009.mp4",
+        "actual": "yes",
+        "pred": "yes",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Beautiful__session148__clip014.mp4",
+        "actual": "beautiful",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User005/Better__session142__clip003.mp4",
+        "actual": "better",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User005/Book__session118__clip006.mp4",
+        "actual": "book",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User005/Breathe__session118__clip010.mp4",
+        "actual": "breathe",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User005/Careful__session121__clip017.mp4",
+        "actual": "careful",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User005/Deaf__session162__clip011.mp4",
+        "actual": "deaf",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User005/Drink__session121__clip012.mp4",
+        "actual": "drink",
+        "pred": "water",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Eat__session135__clip033.mp4",
+        "actual": "eat",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User012/Beautiful__session285__clip001.mp4",
+        "actual": "beautiful",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User012/Better__session254__clip002.mp4",
+        "actual": "better",
+        "pred": "please",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Book__session225__clip003.mp4",
+        "actual": "book",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User012/Breathe__session226__clip000.mp4",
+        "actual": "breathe",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User012/Careful__session231__clip011.mp4",
+        "actual": "careful",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User012/Deaf__session310__clip002.mp4",
+        "actual": "deaf",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User012/Drink__session231__clip006.mp4",
+        "actual": "drink",
+        "pred": null,
+        "reason": "missed"
+      },
+      {
+        "path": "Videos/User012/Eat__session249__clip004.mp4",
+        "actual": "eat",
+        "pred": null,
+        "reason": "ambiguous"
+      }
+    ]
+  },
+  "isl500_gaps_Stream": {
+    "correct": 20,
+    "wrong": 0,
+    "retry": 4,
+    "total": 24,
+    "accepted": 20,
+    "accepted_accuracy": 1.0,
+    "first_attempt": 0.8333333333333334,
+    "false_accept": 2,
+    "unknown": 16,
+    "unknown_rate": 0.125,
+    "partial_prompts": 2,
+    "decisions": {
+      "full": 23,
+      "rejected": 17
+    },
+    "extra": 1,
+    "rows": [
+      {
+        "path": "Videos/User005/Doctor__session148__clip009.mp4",
+        "actual": "doctor",
+        "pred": "doctor",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Goodmorning__session166__clip004.mp4",
+        "actual": "goodmorning",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User005/Hello__session152__clip002.mp4",
+        "actual": "hello",
+        "pred": "hello",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Help__session144__clip002.mp4",
+        "actual": "help",
+        "pred": "help",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Medicine__session166__clip007.mp4",
+        "actual": "medicine",
+        "pred": "medicine",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/No__session162__clip014.mp4",
+        "actual": "no",
+        "pred": "no",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Pain__session147__clip004.mp4",
+        "actual": "pain",
+        "pred": "pain",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Please__session117__clip014.mp4",
+        "actual": "please",
+        "pred": "please",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Thankyou__session101__clip015.mp4",
+        "actual": "thankyou",
+        "pred": "thankyou",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Wait__session105__clip000.mp4",
+        "actual": "wait",
+        "pred": "wait",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Water__session109__clip006.mp4",
+        "actual": "water",
+        "pred": "water",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Yes__session114__clip002.mp4",
+        "actual": "yes",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User012/Doctor__session283__clip008.mp4",
+        "actual": "doctor",
+        "pred": "doctor",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Goodmorning__session322__clip005.mp4",
+        "actual": "goodmorning",
+        "pred": "goodmorning",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Hello__session105__clip008.mp4",
+        "actual": "hello",
+        "pred": "hello",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Help__session105__clip009.mp4",
+        "actual": "help",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User012/Medicine__session133__clip003.mp4",
+        "actual": "medicine",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User012/No__session145__clip005.mp4",
+        "actual": "no",
+        "pred": "no",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Pain__session152__clip001.mp4",
+        "actual": "pain",
+        "pred": "pain",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Please__session159__clip001.mp4",
+        "actual": "please",
+        "pred": "please",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Thankyou__session186__clip000.mp4",
+        "actual": "thankyou",
+        "pred": "thankyou",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Wait__session202__clip003.mp4",
+        "actual": "wait",
+        "pred": "wait",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Water__session208__clip003.mp4",
+        "actual": "water",
+        "pred": "water",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Yes__session213__clip009.mp4",
+        "actual": "yes",
+        "pred": "yes",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Beautiful__session148__clip014.mp4",
+        "actual": "beautiful",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User005/Better__session142__clip003.mp4",
+        "actual": "better",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User005/Book__session118__clip006.mp4",
+        "actual": "book",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User005/Breathe__session118__clip010.mp4",
+        "actual": "breathe",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User005/Careful__session121__clip017.mp4",
+        "actual": "careful",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User005/Deaf__session162__clip011.mp4",
+        "actual": "deaf",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User005/Drink__session121__clip012.mp4",
+        "actual": "drink",
+        "pred": "water",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Eat__session135__clip033.mp4",
+        "actual": "eat",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User012/Beautiful__session285__clip001.mp4",
+        "actual": "beautiful",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User012/Better__session254__clip002.mp4",
+        "actual": "better",
+        "pred": "please",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Book__session225__clip003.mp4",
+        "actual": "book",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User012/Breathe__session226__clip000.mp4",
+        "actual": "breathe",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User012/Careful__session231__clip011.mp4",
+        "actual": "careful",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User012/Deaf__session310__clip002.mp4",
+        "actual": "deaf",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Videos/User012/Drink__session231__clip006.mp4",
+        "actual": "drink",
+        "pred": null,
+        "reason": "missed"
+      },
+      {
+        "path": "Videos/User012/Eat__session249__clip004.mp4",
+        "actual": "eat",
+        "pred": null,
+        "reason": "rejected"
+      }
+    ]
+  },
+  "isl500_gaps_InteractiveStream": {
+    "correct": 22,
+    "wrong": 0,
+    "retry": 2,
+    "total": 24,
+    "accepted": 22,
+    "accepted_accuracy": 1.0,
+    "first_attempt": 0.9166666666666666,
+    "false_accept": 2,
+    "unknown": 16,
+    "unknown_rate": 0.125,
+    "partial_prompts": 2,
+    "decisions": {
+      "full": 23,
+      "ambiguous": 15,
+      "agreement": 1
+    },
+    "extra": 0,
+    "rows": [
+      {
+        "path": "Videos/User005/Doctor__session148__clip009.mp4",
+        "actual": "doctor",
+        "pred": "doctor",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Goodmorning__session166__clip004.mp4",
+        "actual": "goodmorning",
+        "pred": "goodmorning",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Hello__session152__clip002.mp4",
+        "actual": "hello",
+        "pred": "hello",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Help__session144__clip002.mp4",
+        "actual": "help",
+        "pred": "help",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Medicine__session166__clip007.mp4",
+        "actual": "medicine",
+        "pred": "medicine",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/No__session162__clip014.mp4",
+        "actual": "no",
+        "pred": "no",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Pain__session147__clip004.mp4",
+        "actual": "pain",
+        "pred": "pain",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Please__session117__clip014.mp4",
+        "actual": "please",
+        "pred": "please",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Thankyou__session101__clip015.mp4",
+        "actual": "thankyou",
+        "pred": "thankyou",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Wait__session105__clip000.mp4",
+        "actual": "wait",
+        "pred": "wait",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Water__session109__clip006.mp4",
+        "actual": "water",
+        "pred": "water",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Yes__session114__clip002.mp4",
+        "actual": "yes",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User012/Doctor__session283__clip008.mp4",
+        "actual": "doctor",
+        "pred": "doctor",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Goodmorning__session322__clip005.mp4",
+        "actual": "goodmorning",
+        "pred": "goodmorning",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Hello__session105__clip008.mp4",
+        "actual": "hello",
+        "pred": "hello",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Help__session105__clip009.mp4",
+        "actual": "help",
+        "pred": "help",
+        "reason": "agreement"
+      },
+      {
+        "path": "Videos/User012/Medicine__session133__clip003.mp4",
+        "actual": "medicine",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User012/No__session145__clip005.mp4",
+        "actual": "no",
+        "pred": "no",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Pain__session152__clip001.mp4",
+        "actual": "pain",
+        "pred": "pain",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Please__session159__clip001.mp4",
+        "actual": "please",
+        "pred": "please",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Thankyou__session186__clip000.mp4",
+        "actual": "thankyou",
+        "pred": "thankyou",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Wait__session202__clip003.mp4",
+        "actual": "wait",
+        "pred": "wait",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Water__session208__clip003.mp4",
+        "actual": "water",
+        "pred": "water",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Yes__session213__clip009.mp4",
+        "actual": "yes",
+        "pred": "yes",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Beautiful__session148__clip014.mp4",
+        "actual": "beautiful",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User005/Better__session142__clip003.mp4",
+        "actual": "better",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User005/Book__session118__clip006.mp4",
+        "actual": "book",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User005/Breathe__session118__clip010.mp4",
+        "actual": "breathe",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User005/Careful__session121__clip017.mp4",
+        "actual": "careful",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User005/Deaf__session162__clip011.mp4",
+        "actual": "deaf",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User005/Drink__session121__clip012.mp4",
+        "actual": "drink",
+        "pred": "water",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User005/Eat__session135__clip033.mp4",
+        "actual": "eat",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User012/Beautiful__session285__clip001.mp4",
+        "actual": "beautiful",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User012/Better__session254__clip002.mp4",
+        "actual": "better",
+        "pred": "please",
+        "reason": "full"
+      },
+      {
+        "path": "Videos/User012/Book__session225__clip003.mp4",
+        "actual": "book",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User012/Breathe__session226__clip000.mp4",
+        "actual": "breathe",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User012/Careful__session231__clip011.mp4",
+        "actual": "careful",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User012/Deaf__session310__clip002.mp4",
+        "actual": "deaf",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Videos/User012/Drink__session231__clip006.mp4",
+        "actual": "drink",
+        "pred": null,
+        "reason": "missed"
+      },
+      {
+        "path": "Videos/User012/Eat__session249__clip004.mp4",
+        "actual": "eat",
+        "pred": null,
+        "reason": "ambiguous"
+      }
+    ]
+  },
+  "include_normal_Stream": {
+    "correct": 1,
+    "wrong": 0,
+    "retry": 7,
+    "total": 8,
+    "accepted": 1,
+    "accepted_accuracy": 1.0,
+    "first_attempt": 0.125,
+    "false_accept": 0,
+    "unknown": 0,
+    "unknown_rate": null,
+    "partial_prompts": 0,
+    "decisions": {
+      "rejected": 7,
+      "full": 1
+    },
+    "extra": 0,
+    "rows": [
+      {
+        "path": "Greetings/48. Hello/MVI_0039.MOV",
+        "actual": "hello",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Greetings/48. Hello/MVI_9984.MOV",
+        "actual": "hello",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Greetings/51. Good Morning/MVI_9935.MOV",
+        "actual": "goodmorning",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Greetings/51. Good Morning/MVI_9971.MOV",
+        "actual": "goodmorning",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Greetings/55. Thank you/MVI_9950.MOV",
+        "actual": "thankyou",
+        "pred": "thankyou",
+        "reason": "full"
+      },
+      {
+        "path": "Greetings/55. Thank you/MVI_9987.MOV",
+        "actual": "thankyou",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Jobs/87. Doctor/MVI_4754.MOV",
+        "actual": "doctor",
+        "pred": null,
+        "reason": "rejected"
+      },
+      {
+        "path": "Society/3. Medicine/MVI_8665.MOV",
+        "actual": "medicine",
+        "pred": null,
+        "reason": "rejected"
+      }
+    ]
+  },
+  "include_normal_InteractiveStream": {
+    "correct": 1,
+    "wrong": 0,
+    "retry": 7,
+    "total": 8,
+    "accepted": 1,
+    "accepted_accuracy": 1.0,
+    "first_attempt": 0.125,
+    "false_accept": 0,
+    "unknown": 0,
+    "unknown_rate": null,
+    "partial_prompts": 0,
+    "decisions": {
+      "ambiguous": 7,
+      "full": 1
+    },
+    "extra": 0,
+    "rows": [
+      {
+        "path": "Greetings/48. Hello/MVI_0039.MOV",
+        "actual": "hello",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Greetings/48. Hello/MVI_9984.MOV",
+        "actual": "hello",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Greetings/51. Good Morning/MVI_9935.MOV",
+        "actual": "goodmorning",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Greetings/51. Good Morning/MVI_9971.MOV",
+        "actual": "goodmorning",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Greetings/55. Thank you/MVI_9950.MOV",
+        "actual": "thankyou",
+        "pred": "thankyou",
+        "reason": "full"
+      },
+      {
+        "path": "Greetings/55. Thank you/MVI_9987.MOV",
+        "actual": "thankyou",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Jobs/87. Doctor/MVI_4754.MOV",
+        "actual": "doctor",
+        "pred": null,
+        "reason": "ambiguous"
+      },
+      {
+        "path": "Society/3. Medicine/MVI_8665.MOV",
+        "actual": "medicine",
+        "pred": null,
+        "reason": "ambiguous"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+schema="hands-v1"
+fps=12
+preroll=0.2
+quiet=0.25
+maximum=3.0
+loss=0.35
+quality=0.42

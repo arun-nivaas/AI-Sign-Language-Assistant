@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AI Sign Language Assistant
+.venv/
+.cache/
+data/
+assets/
+models/
+.env*
+*.key
+.runtime/
+reports/*.log
+reports/environment.txt

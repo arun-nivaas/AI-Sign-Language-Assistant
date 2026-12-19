@@ -1,0 +1,158 @@
+[
+  {
+    "id": "include-pool-128-42-1797566997613226678",
+    "kind": "pool",
+    "features": 128,
+    "seed": 42,
+    "epoch": 24,
+    "train_correct": 64,
+    "train": 64,
+    "val_correct": 8,
+    "val": 8,
+    "negatives": 0,
+    "loss": 0.015158990398049355,
+    "utility": 1.0,
+    "gate": [
+      0.25,
+      0.05
+    ],
+    "correct": 8,
+    "wrong": 0,
+    "false_accept": null,
+    "automatic": {
+      "correct": 8,
+      "wrong": 0,
+      "false_accept": null
+    }
+  },
+  {
+    "id": "include-pool-128-73-1797566999374467433",
+    "kind": "pool",
+    "features": 128,
+    "seed": 73,
+    "epoch": 16,
+    "train_correct": 64,
+    "train": 64,
+    "val_correct": 8,
+    "val": 8,
+    "negatives": 0,
+    "loss": 0.04076676815748215,
+    "utility": 1.0,
+    "gate": [
+      0.25,
+      0.05
+    ],
+    "correct": 8,
+    "wrong": 0,
+    "false_accept": null,
+    "automatic": {
+      "correct": 8,
+      "wrong": 0,
+      "false_accept": null
+    }
+  },
+  {
+    "id": "include-pool-140-42-1797567001173974614",
+    "kind": "pool",
+    "features": 140,
+    "seed": 42,
+    "epoch": 21,
+    "train_correct": 64,
+    "train": 64,
+    "val_correct": 8,
+    "val": 8,
+    "negatives": 0,
+    "loss": 0.0028781259898096323,
+    "utility": 1.0,
+    "gate": [
+      0.25,
+      0.05
+    ],
+    "correct": 8,
+    "wrong": 0,
+    "false_accept": null,
+    "automatic": {
+      "correct": 8,
+      "wrong": 0,
+      "false_accept": null
+    }
+  },
+  {
+    "id": "include-pool-140-73-1797567003062688789",
+    "kind": "pool",
+    "features": 140,
+    "seed": 73,
+    "epoch": 31,
+    "train_correct": 64,
+    "train": 64,
+    "val_correct": 8,
+    "val": 8,
+    "negatives": 0,
+    "loss": 0.002751000225543976,
+    "utility": 1.0,
+    "gate": [
+      0.25,
+      0.05
+    ],
+    "correct": 8,
+    "wrong": 0,
+    "false_accept": null,
+    "automatic": {
+      "correct": 8,
+      "wrong": 0,
+      "false_accept": null
+    }
+  },
+  {
+    "id": "include-pool-86-42-1797567005146183921",
+    "kind": "pool",
+    "features": 86,
+    "seed": 42,
+    "epoch": 35,
+    "train_correct": 64,
+    "train": 64,
+    "val_correct": 8,
+    "val": 8,
+    "negatives": 0,
+    "loss": 0.010658074170351028,
+    "utility": 1.0,
+    "gate": [
+      0.25,
+      0.05
+    ],
+    "correct": 8,
+    "wrong": 0,
+    "false_accept": null,
+    "automatic": {
+      "correct": 8,
+      "wrong": 0,
+      "false_accept": null
+    }
+  },
+  {
+    "id": "include-pool-86-73-1797567006889722207",
+    "kind": "pool",
+    "features": 86,
+    "seed": 73,
+    "epoch": 44,
+    "train_correct": 64,
+    "train": 64,
+    "val_correct": 8,
+    "val": 8,
+    "negatives": 0,
+    "loss": 0.036131903529167175,
+    "utility": 1.0,
+    "gate": [
+      0.25,
+      0.05
+    ],
+    "correct": 8,
+    "wrong": 0,
+    "false_accept": null,
+    "automatic": {
+      "correct": 8,
+      "wrong": 0,
+      "false_accept": null
+    }
+  }
+]

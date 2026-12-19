@@ -1,0 +1,97 @@
+.stMainBlockContainer {
+    max-width: 1220px;
+    padding: 4rem 3rem 2rem;
+}
+.masthead, .status, .mark, .viewfinder {
+    display: flex;
+    align-items: center;
+}
+.masthead { gap: 14px; margin-bottom: 8px; color: #61617b; font-size: 15px; }
+.stHtml .masthead h1 {
+    margin: 0;
+    font-size: 32px;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    padding: 0;
+    color: #201f38;
+}
+.mark {
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    flex: none;
+    background: linear-gradient(145deg, #8567f4, #5136c2);
+    color: white;
+    border-radius: 17px;
+    box-shadow: 0 5px 12px #4222a622;
+}
+.mark img { width: 40px; filter: brightness(1.3); }
+.status {
+    flex-shrink: 0;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    padding: 6px 12px;
+    border-radius: 20px;
+    color: #12634e;
+    background: #dff5ec;
+    margin-left: auto;
+}
+.status::before {
+    content: "";
+    background: #179774;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+}
+.st-key-preview {
+    padding: 22px;
+    background: white;
+    border: 1px solid #e5e5f0;
+    border-radius: 21px;
+    box-shadow: 0 6px 22px #2d225609;
+}
+.viewfinder {
+    position: relative;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 36px 18px 24px;
+    min-height: clamp(260px, 31vh, 310px);
+    color: #d2d2e9;
+    border-radius: 14px;
+    background:
+        linear-gradient(#bebaff09 1px, transparent 1px) center / 36px 36px,
+        linear-gradient(90deg, #bebaff09 1px, transparent 1px) center / 36px 36px,
+        radial-gradient(ellipse at 50% 36%, #403977, transparent 70%), #171731;
+}
+.viewfinder .status {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    color: #eeefff;
+    background: #ffffff12;
+}
+.viewfinder .status::before { background: #bebed5; }
+.viewfinder img { width: 96px; margin: 10px 0 14px; }
+.viewfinder strong { font-size: 22px; margin-bottom: 4px; color: white; }
+/* Keep automatic speech active without a player or an empty layout row. */
+.st-key-preview [data-testid="stElementContainer"]:has(audio),
+.st-key-preview audio { display: none; }
+.st-key-preview h1 { color: #087443; }
+.st-key-preview h3 { font-size: 22px; padding: 0; }
+.st-key-preview button { font-weight: 600; }
+@media (max-width: 900px) {
+    .stMainBlockContainer { padding-inline: 1rem; }
+    .st-key-preview { padding: 16px; }
+}
+@media (max-width: 560px) {
+    .masthead { flex-wrap: wrap; gap: 10px; font-size: 13px; }
+    .stHtml .masthead h1 { margin: 0; font-size: 24px; }
+    .mark { width: 44px; height: 44px; border-radius: 13px; }
+    .mark img { width: 32px; }
+    .masthead > div:nth-child(2) { flex: 1 1 calc(100% - 54px); }
+    .masthead .status { margin: 0; }
+    .viewfinder img { width: 74px; margin-top: 28px; }
+}

@@ -1,0 +1,1693 @@
+{
+  "source": "isl500",
+  "version": "isl500-ensemble-86-0-1797567231907967112",
+  "model_hash": "f434e8f022e7e0431d9e4bb491c192b38fcead13c637cbe2e81173b9765c74e7",
+  "split_hash": "2dcc97f310ee847d4b8680a800e80112c14eb2391fd8c6eed2e24601b3335020",
+  "isolated": {
+    "correct": 31,
+    "wrong": 0,
+    "retry": 5,
+    "total": 36,
+    "accepted": 31,
+    "accepted_accuracy": 1.0,
+    "first_attempt": 0.8611111111111112,
+    "false_accept": 6,
+    "unknown": 24,
+    "unknown_rate": 0.25
+  },
+  "macro_f1": 0.9166666666666669,
+  "by_signer": {
+    "User001": {
+      "correct": 12,
+      "wrong": 0,
+      "retry": 0,
+      "total": 12,
+      "accepted": 12,
+      "accepted_accuracy": 1.0,
+      "first_attempt": 1.0,
+      "false_accept": 3,
+      "unknown": 8,
+      "unknown_rate": 0.375
+    },
+    "User002": {
+      "correct": 10,
+      "wrong": 0,
+      "retry": 2,
+      "total": 12,
+      "accepted": 10,
+      "accepted_accuracy": 1.0,
+      "first_attempt": 0.8333333333333334,
+      "false_accept": 2,
+      "unknown": 8,
+      "unknown_rate": 0.25
+    },
+    "User011": {
+      "correct": 9,
+      "wrong": 0,
+      "retry": 3,
+      "total": 12,
+      "accepted": 9,
+      "accepted_accuracy": 1.0,
+      "first_attempt": 0.75,
+      "false_accept": 1,
+      "unknown": 8,
+      "unknown_rate": 0.125
+    }
+  },
+  "by_word": {
+    "hello": {
+      "correct": 3,
+      "wrong": 0,
+      "retry": 0,
+      "total": 3,
+      "accepted": 3,
+      "accepted_accuracy": 1.0,
+      "first_attempt": 1.0,
+      "false_accept": 0,
+      "unknown": 0,
+      "unknown_rate": null
+    },
+    "thankyou": {
+      "correct": 2,
+      "wrong": 0,
+      "retry": 1,
+      "total": 3,
+      "accepted": 2,
+      "accepted_accuracy": 1.0,
+      "first_attempt": 0.6666666666666666,
+      "false_accept": 0,
+      "unknown": 0,
+      "unknown_rate": null
+    },
+    "please": {
+      "correct": 2,
+      "wrong": 0,
+      "retry": 1,
+      "total": 3,
+      "accepted": 2,
+      "accepted_accuracy": 1.0,
+      "first_attempt": 0.6666666666666666,
+      "false_accept": 0,
+      "unknown": 0,
+      "unknown_rate": null
+    },
+    "help": {
+      "correct": 3,
+      "wrong": 0,
+      "retry": 0,
+      "total": 3,
+      "accepted": 3,
+      "accepted_accuracy": 1.0,
+      "first_attempt": 1.0,
+      "false_accept": 0,
+      "unknown": 0,
+      "unknown_rate": null
+    },
+    "yes": {
+      "correct": 3,
+      "wrong": 0,
+      "retry": 0,
+      "total": 3,
+      "accepted": 3,
+      "accepted_accuracy": 1.0,
+      "first_attempt": 1.0,
+      "false_accept": 0,
+      "unknown": 0,
+      "unknown_rate": null
+    },
+    "no": {
+      "correct": 2,
+      "wrong": 0,
+      "retry": 1,
+      "total": 3,
+      "accepted": 2,
+      "accepted_accuracy": 1.0,
+      "first_attempt": 0.6666666666666666,
+      "false_accept": 0,
+      "unknown": 0,
+      "unknown_rate": null
+    },
+    "water": {
+      "correct": 3,
+      "wrong": 0,
+      "retry": 0,
+      "total": 3,
+      "accepted": 3,
+      "accepted_accuracy": 1.0,
+      "first_attempt": 1.0,
+      "false_accept": 0,
+      "unknown": 0,
+      "unknown_rate": null
+    },
+    "doctor": {
+      "correct": 3,
+      "wrong": 0,
+      "retry": 0,
+      "total": 3,
+      "accepted": 3,
+      "accepted_accuracy": 1.0,
+      "first_attempt": 1.0,
+      "false_accept": 0,
+      "unknown": 0,
+      "unknown_rate": null
+    },
+    "wait": {
+      "correct": 2,
+      "wrong": 0,
+      "retry": 1,
+      "total": 3,
+      "accepted": 2,
+      "accepted_accuracy": 1.0,
+      "first_attempt": 0.6666666666666666,
+      "false_accept": 0,
+      "unknown": 0,
+      "unknown_rate": null
+    },
+    "goodmorning": {
+      "correct": 3,
+      "wrong": 0,
+      "retry": 0,
+      "total": 3,
+      "accepted": 3,
+      "accepted_accuracy": 1.0,
+      "first_attempt": 1.0,
+      "false_accept": 0,
+      "unknown": 0,
+      "unknown_rate": null
+    },
+    "pain": {
+      "correct": 3,
+      "wrong": 0,
+      "retry": 0,
+      "total": 3,
+      "accepted": 3,
+      "accepted_accuracy": 1.0,
+      "first_attempt": 1.0,
+      "false_accept": 0,
+      "unknown": 0,
+      "unknown_rate": null
+    },
+    "medicine": {
+      "correct": 2,
+      "wrong": 0,
+      "retry": 1,
+      "total": 3,
+      "accepted": 2,
+      "accepted_accuracy": 1.0,
+      "first_attempt": 0.6666666666666666,
+      "false_accept": 0,
+      "unknown": 0,
+      "unknown_rate": null
+    }
+  },
+  "tracker_fps": 21.18396322546703,
+  "dropped": 0,
+  "automatic": {
+    "correct": 29,
+    "wrong": 0,
+    "retry": 7,
+    "total": 36,
+    "accepted": 29,
+    "accepted_accuracy": 1.0,
+    "first_attempt": 0.8055555555555556,
+    "false_accept": 6,
+    "unknown": 24,
+    "unknown_rate": 0.25,
+    "unmatched": 0,
+    "rejected": 27,
+    "extra": 0,
+    "duplicates": 0,
+    "premature": 0,
+    "latency_s_p50_p95": [
+      0.27024444444444384,
+      0.33783222222220743
+    ],
+    "cached_frames": 3016,
+    "reference_intervals": [
+      [
+        1.5196555555555555,
+        2.9382111111111113
+      ],
+      [
+        7.289355555555556,
+        9.281922222222223
+      ],
+      [
+        13.80187777777778,
+        15.119000000000002
+      ],
+      [
+        19.638977777777782,
+        21.46273333333334
+      ],
+      [
+        26.15165555555556,
+        27.23241111111112
+      ],
+      [
+        31.68482222222223,
+        33.204577777777786
+      ],
+      [
+        37.72477777777778,
+        39.379566666666676
+      ],
+      [
+        44.135988888888896,
+        45.55454444444445
+      ],
+      [
+        49.90571111111112,
+        51.15547777777779
+      ],
+      [
+        55.43896666666667,
+        56.992477777777786
+      ],
+      [
+        61.44514444444445,
+        63.00865555555556
+      ],
+      [
+        67.21475555555557,
+        68.70071111111112
+      ],
+      [
+        72.44392222222224,
+        73.69351111111112
+      ],
+      [
+        75.44421111111113,
+        77.03145555555558
+      ],
+      [
+        78.81608888888891,
+        79.96445555555557
+      ],
+      [
+        81.74892222222225,
+        83.3361777777778
+      ],
+      [
+        85.18823333333336,
+        86.43793333333336
+      ],
+      [
+        88.22251111111115,
+        89.40444444444448
+      ],
+      [
+        90.98633333333338,
+        92.5061666666667
+      ],
+      [
+        94.4257555555556,
+        95.84408888888893
+      ],
+      [
+        98.03394444444449,
+        99.6211555555556
+      ],
+      [
+        103.46583333333338,
+        104.88437777777783
+      ],
+      [
+        107.81692222222227,
+        108.66120000000005
+      ],
+      [
+        110.41195555555561,
+        112.74218888888893
+      ],
+      [
+        116.10392222222227,
+        116.74560000000005
+      ],
+      [
+        119.67843333333339,
+        120.75918888888894
+      ],
+      [
+        124.02987777777783,
+        124.77277777777783
+      ],
+      [
+        127.63827777777783,
+        128.71891111111117
+      ],
+      [
+        131.88813333333337,
+        132.56357777777782
+      ],
+      [
+        135.83394444444448,
+        136.67822222222225
+      ],
+      [
+        139.88105555555558,
+        140.61411111111113
+      ],
+      [
+        143.72581111111114,
+        145.04282222222224
+      ],
+      [
+        148.54973333333334,
+        149.6304
+      ],
+      [
+        153.06965555555556,
+        154.15051111111111
+      ],
+      [
+        158.02888888888887,
+        158.9407
+      ],
+      [
+        162.51523333333333,
+        163.4270222222222
+      ],
+      [
+        167.88964444444443,
+        169.53453333333331
+      ],
+      [
+        173.64928888888883,
+        176.72261111111106
+      ],
+      [
+        181.07383333333325,
+        182.3233444444444
+      ],
+      [
+        186.4043555555555,
+        187.9240777777777
+      ],
+      [
+        192.78192222222216,
+        194.60554444444438
+      ],
+      [
+        199.73341111111102,
+        201.6246999999999
+      ],
+      [
+        206.14504444444435,
+        207.96865555555544
+      ],
+      [
+        212.556311111111,
+        214.24487777777765
+      ],
+      [
+        218.19104444444432,
+        219.4405444444443
+      ],
+      [
+        221.1913444444443,
+        223.69039999999984
+      ],
+      [
+        225.9816777777776,
+        228.21064444444428
+      ],
+      [
+        230.40049999999982,
+        231.9877555555554
+      ],
+      [
+        234.07623333333314,
+        235.42706666666646
+      ],
+      [
+        238.4274999999998,
+        240.2511888888887
+      ],
+      [
+        242.27221111111092,
+        243.69057777777758
+      ],
+      [
+        245.2726111111109,
+        247.19768888888868
+      ],
+      [
+        250.63715555555535,
+        251.6167111111109
+      ],
+      [
+        254.8196444444442,
+        257.0485555555553
+      ],
+      [
+        260.4205666666665,
+        261.56883333333315
+      ],
+      [
+        264.6029444444443,
+        265.7512333333332
+      ],
+      [
+        269.5283222222221,
+        270.8454444444443
+      ],
+      [
+        274.2847555555554,
+        275.80447777777766
+      ],
+      [
+        279.0749333333332,
+        279.88556666666653
+      ],
+      [
+        283.2573888888887,
+        284.4056777777776
+      ]
+    ],
+    "emissions": [
+      [
+        1.5196555555555555,
+        2.9382111111111113,
+        3.275877777777778,
+        "doctor"
+      ],
+      [
+        7.289355555555556,
+        7.627022222222222,
+        7.9648,
+        null
+      ],
+      [
+        8.201166666666666,
+        9.281922222222223,
+        9.552055555555555,
+        null
+      ],
+      [
+        13.80187777777778,
+        15.119000000000002,
+        15.389133333333334,
+        "hello"
+      ],
+      [
+        19.638977777777782,
+        21.46273333333334,
+        21.732977777777784,
+        "help"
+      ],
+      [
+        26.15165555555556,
+        27.23241111111112,
+        27.50254444444445,
+        "medicine"
+      ],
+      [
+        31.68482222222223,
+        33.204577777777786,
+        33.54243333333334,
+        "no"
+      ],
+      [
+        37.72477777777778,
+        39.379566666666676,
+        39.64981111111112,
+        "pain"
+      ],
+      [
+        44.135988888888896,
+        45.55454444444445,
+        45.824766666666676,
+        "please"
+      ],
+      [
+        49.90571111111112,
+        51.15547777777779,
+        51.493055555555564,
+        "thankyou"
+      ],
+      [
+        55.43896666666667,
+        56.992477777777786,
+        57.26261111111112,
+        "wait"
+      ],
+      [
+        61.44514444444445,
+        63.00865555555556,
+        63.34646666666668,
+        "water"
+      ],
+      [
+        67.21475555555557,
+        68.70071111111112,
+        69.0384888888889,
+        "yes"
+      ],
+      [
+        72.44392222222224,
+        73.69351111111112,
+        73.96375555555557,
+        "doctor"
+      ],
+      [
+        75.44421111111113,
+        76.05198888888891,
+        76.3897777777778,
+        null
+      ],
+      [
+        78.81608888888891,
+        79.96445555555557,
+        80.23465555555558,
+        "hello"
+      ],
+      [
+        81.74892222222225,
+        83.3361777777778,
+        83.60642222222225,
+        "help"
+      ],
+      [
+        85.18823333333336,
+        86.43793333333336,
+        86.70815555555558,
+        "medicine"
+      ],
+      [
+        88.22251111111115,
+        89.40444444444448,
+        89.74211111111114,
+        "no"
+      ],
+      [
+        90.98633333333338,
+        92.5061666666667,
+        92.84383333333338,
+        "pain"
+      ],
+      [
+        94.4257555555556,
+        95.84408888888893,
+        96.11433333333338,
+        null
+      ],
+      [
+        98.03394444444449,
+        99.6211555555556,
+        99.89146666666672,
+        null
+      ],
+      [
+        103.46583333333338,
+        104.88437777777783,
+        105.23203333333338,
+        "wait"
+      ],
+      [
+        107.81692222222227,
+        108.66120000000005,
+        108.96521111111116,
+        "water"
+      ],
+      [
+        110.41195555555561,
+        112.74218888888893,
+        113.07996666666672,
+        "yes"
+      ],
+      [
+        116.10392222222227,
+        116.74560000000005,
+        117.01587777777782,
+        "doctor"
+      ],
+      [
+        119.67843333333339,
+        120.75918888888894,
+        121.02932222222228,
+        "goodmorning"
+      ],
+      [
+        124.02987777777783,
+        124.77277777777783,
+        125.04291111111117,
+        "hello"
+      ],
+      [
+        127.63827777777783,
+        128.71891111111117,
+        129.05657777777785,
+        "help"
+      ],
+      [
+        131.88813333333337,
+        132.56357777777782,
+        132.90124444444447,
+        null
+      ],
+      [
+        135.83394444444448,
+        136.67822222222225,
+        137.01600000000002,
+        null
+      ],
+      [
+        139.88105555555558,
+        140.61411111111113,
+        140.88424444444448,
+        "pain"
+      ],
+      [
+        143.72581111111114,
+        145.04282222222224,
+        145.31306666666669,
+        "please"
+      ],
+      [
+        148.54973333333334,
+        149.6304,
+        149.90053333333333,
+        "thankyou"
+      ],
+      [
+        153.06965555555556,
+        154.15051111111111,
+        154.42073333333335,
+        null
+      ],
+      [
+        158.02888888888887,
+        158.9407,
+        159.27847777777777,
+        "water"
+      ],
+      [
+        162.51523333333333,
+        163.4270222222222,
+        163.69715555555555,
+        "yes"
+      ],
+      [
+        167.88964444444443,
+        169.53453333333331,
+        169.80466666666663,
+        "help"
+      ],
+      [
+        173.64928888888883,
+        176.72261111111106,
+        176.72261111111106,
+        null
+      ],
+      [
+        181.07383333333325,
+        182.3233444444444,
+        182.6611666666666,
+        "water"
+      ],
+      [
+        186.4043555555555,
+        187.9240777777777,
+        188.26185555555548,
+        null
+      ],
+      [
+        192.78192222222216,
+        194.60554444444438,
+        194.87578888888882,
+        null
+      ],
+      [
+        199.73341111111102,
+        201.6246999999999,
+        201.8949888888888,
+        null
+      ],
+      [
+        206.14504444444435,
+        207.96865555555544,
+        208.23889999999992,
+        null
+      ],
+      [
+        212.556311111111,
+        214.24487777777765,
+        214.58265555555542,
+        "please"
+      ],
+      [
+        218.19104444444432,
+        219.4405444444443,
+        219.77821111111098,
+        null
+      ],
+      [
+        221.1913444444443,
+        223.69039999999984,
+        224.02816666666652,
+        null
+      ],
+      [
+        225.9816777777776,
+        228.21064444444428,
+        228.48086666666651,
+        null
+      ],
+      [
+        230.40049999999982,
+        231.17724444444428,
+        231.51491111111093,
+        null
+      ],
+      [
+        231.64997777777762,
+        231.9877555555554,
+        232.25788888888871,
+        null
+      ],
+      [
+        234.07623333333314,
+        235.42706666666646,
+        235.76473333333314,
+        "thankyou"
+      ],
+      [
+        238.4274999999998,
+        240.2511888888887,
+        240.52132222222204,
+        null
+      ],
+      [
+        242.27221111111092,
+        243.69057777777758,
+        244.0284888888887,
+        null
+      ],
+      [
+        245.2726111111109,
+        247.19768888888868,
+        247.4679111111109,
+        "please"
+      ],
+      [
+        250.63715555555535,
+        251.6167111111109,
+        251.88673333333313,
+        null
+      ],
+      [
+        254.8196444444442,
+        257.0485555555553,
+        257.31875555555536,
+        null
+      ],
+      [
+        260.4205666666665,
+        261.56883333333315,
+        261.83896666666647,
+        null
+      ],
+      [
+        264.6029444444443,
+        265.7512333333332,
+        266.02136666666655,
+        null
+      ],
+      [
+        269.5283222222221,
+        270.8454444444443,
+        271.1155777777777,
+        null
+      ],
+      [
+        274.2847555555554,
+        275.80447777777766,
+        276.1421444444443,
+        null
+      ],
+      [
+        279.0749333333332,
+        279.88556666666653,
+        280.15578888888876,
+        null
+      ],
+      [
+        283.2573888888887,
+        284.4056777777776,
+        284.6759222222221,
+        "please"
+      ]
+    ],
+    "simulated_blank_frames": 420,
+    "cached_fps": 244.23214115692113,
+    "rows": [
+      {
+        "path": "Videos/User001/Doctor__session122__clip024.mp4",
+        "signer": "User001",
+        "actual": "doctor",
+        "pred": "doctor",
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Goodmorning__session113__clip030.mp4",
+        "signer": "User001",
+        "actual": "goodmorning",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Hello__session101__clip021.mp4",
+        "signer": "User001",
+        "actual": "hello",
+        "pred": "hello",
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Help__session111__clip022.mp4",
+        "signer": "User001",
+        "actual": "help",
+        "pred": "help",
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Medicine__session113__clip027.mp4",
+        "signer": "User001",
+        "actual": "medicine",
+        "pred": "medicine",
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/No__session104__clip019.mp4",
+        "signer": "User001",
+        "actual": "no",
+        "pred": "no",
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Pain__session102__clip019.mp4",
+        "signer": "User001",
+        "actual": "pain",
+        "pred": "pain",
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Please__session104__clip016.mp4",
+        "signer": "User001",
+        "actual": "please",
+        "pred": "please",
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Thankyou__session122__clip016.mp4",
+        "signer": "User001",
+        "actual": "thankyou",
+        "pred": "thankyou",
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Wait__session100__clip006.mp4",
+        "signer": "User001",
+        "actual": "wait",
+        "pred": "wait",
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Water__session117__clip006.mp4",
+        "signer": "User001",
+        "actual": "water",
+        "pred": "water",
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Yes__session105__clip014.mp4",
+        "signer": "User001",
+        "actual": "yes",
+        "pred": "yes",
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Doctor__session158__clip007.mp4",
+        "signer": "User002",
+        "actual": "doctor",
+        "pred": "doctor",
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Goodmorning__session163__clip002.mp4",
+        "signer": "User002",
+        "actual": "goodmorning",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Hello__session159__clip015.mp4",
+        "signer": "User002",
+        "actual": "hello",
+        "pred": "hello",
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Help__session155__clip011.mp4",
+        "signer": "User002",
+        "actual": "help",
+        "pred": "help",
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Medicine__session163__clip005.mp4",
+        "signer": "User002",
+        "actual": "medicine",
+        "pred": "medicine",
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/No__session161__clip025.mp4",
+        "signer": "User002",
+        "actual": "no",
+        "pred": "no",
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Pain__session177__clip027.mp4",
+        "signer": "User002",
+        "actual": "pain",
+        "pred": "pain",
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Please__session106__clip004.mp4",
+        "signer": "User002",
+        "actual": "please",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Thankyou__session128__clip004.mp4",
+        "signer": "User002",
+        "actual": "thankyou",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Wait__session135__clip008.mp4",
+        "signer": "User002",
+        "actual": "wait",
+        "pred": "wait",
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Water__session158__clip023.mp4",
+        "signer": "User002",
+        "actual": "water",
+        "pred": "water",
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Yes__session140__clip009.mp4",
+        "signer": "User002",
+        "actual": "yes",
+        "pred": "yes",
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Doctor__session170__clip006.mp4",
+        "signer": "User011",
+        "actual": "doctor",
+        "pred": "doctor",
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Goodmorning__session185__clip004.mp4",
+        "signer": "User011",
+        "actual": "goodmorning",
+        "pred": "goodmorning",
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Hello__session172__clip006.mp4",
+        "signer": "User011",
+        "actual": "hello",
+        "pred": "hello",
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Help__session159__clip001.mp4",
+        "signer": "User011",
+        "actual": "help",
+        "pred": "help",
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Medicine__session189__clip002.mp4",
+        "signer": "User011",
+        "actual": "medicine",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/No__session179__clip008.mp4",
+        "signer": "User011",
+        "actual": "no",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Pain__session167__clip011.mp4",
+        "signer": "User011",
+        "actual": "pain",
+        "pred": "pain",
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Please__session135__clip022.mp4",
+        "signer": "User011",
+        "actual": "please",
+        "pred": "please",
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Thankyou__session119__clip002.mp4",
+        "signer": "User011",
+        "actual": "thankyou",
+        "pred": "thankyou",
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Wait__session125__clip008.mp4",
+        "signer": "User011",
+        "actual": "wait",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Water__session127__clip006.mp4",
+        "signer": "User011",
+        "actual": "water",
+        "pred": "water",
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Yes__session133__clip016.mp4",
+        "signer": "User011",
+        "actual": "yes",
+        "pred": "yes",
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Accident__session118__clip015.mp4",
+        "signer": "User001",
+        "actual": "accident",
+        "pred": "help",
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Adult__session113__clip002.mp4",
+        "signer": "User001",
+        "actual": "adult",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Bath__session125__clip008.mp4",
+        "signer": "User001",
+        "actual": "bath",
+        "pred": "water",
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Before__session105__clip010.mp4",
+        "signer": "User001",
+        "actual": "before",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Close__session105__clip021.mp4",
+        "signer": "User001",
+        "actual": "close",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Cure__session124__clip005.mp4",
+        "signer": "User001",
+        "actual": "cure",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Dance__session111__clip008.mp4",
+        "signer": "User001",
+        "actual": "dance",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Evening__session104__clip022.mp4",
+        "signer": "User001",
+        "actual": "evening",
+        "pred": "please",
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Accident__session159__clip024.mp4",
+        "signer": "User002",
+        "actual": "accident",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Adult__session181__clip020.mp4",
+        "signer": "User002",
+        "actual": "adult",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Bath__session149__clip009.mp4",
+        "signer": "User002",
+        "actual": "bath",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Before__session177__clip017.mp4",
+        "signer": "User002",
+        "actual": "before",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Close__session141__clip032.mp4",
+        "signer": "User002",
+        "actual": "close",
+        "pred": "thankyou",
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Cure__session162__clip033.mp4",
+        "signer": "User002",
+        "actual": "cure",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Dance__session160__clip007.mp4",
+        "signer": "User002",
+        "actual": "dance",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User002/Evening__session145__clip015.mp4",
+        "signer": "User002",
+        "actual": "evening",
+        "pred": "please",
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Accident__session172__clip014.mp4",
+        "signer": "User011",
+        "actual": "accident",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Adult__session145__clip005.mp4",
+        "signer": "User011",
+        "actual": "adult",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Bath__session230__clip000.mp4",
+        "signer": "User011",
+        "actual": "bath",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Before__session142__clip024.mp4",
+        "signer": "User011",
+        "actual": "before",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Close__session135__clip024.mp4",
+        "signer": "User011",
+        "actual": "close",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Cure__session183__clip006.mp4",
+        "signer": "User011",
+        "actual": "cure",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Dance__session172__clip032.mp4",
+        "signer": "User011",
+        "actual": "dance",
+        "pred": null,
+        "matched": true
+      },
+      {
+        "path": "Videos/User011/Evening__session144__clip016.mp4",
+        "signer": "User011",
+        "actual": "evening",
+        "pred": "please",
+        "matched": true
+      }
+    ]
+  },
+  "isolated_rows": [
+    {
+      "path": "Videos/User001/Doctor__session122__clip024.mp4",
+      "signer": "User001",
+      "actual": "doctor",
+      "pred": "doctor"
+    },
+    {
+      "path": "Videos/User001/Goodmorning__session113__clip030.mp4",
+      "signer": "User001",
+      "actual": "goodmorning",
+      "pred": "goodmorning"
+    },
+    {
+      "path": "Videos/User001/Hello__session101__clip021.mp4",
+      "signer": "User001",
+      "actual": "hello",
+      "pred": "hello"
+    },
+    {
+      "path": "Videos/User001/Help__session111__clip022.mp4",
+      "signer": "User001",
+      "actual": "help",
+      "pred": "help"
+    },
+    {
+      "path": "Videos/User001/Medicine__session113__clip027.mp4",
+      "signer": "User001",
+      "actual": "medicine",
+      "pred": "medicine"
+    },
+    {
+      "path": "Videos/User001/No__session104__clip019.mp4",
+      "signer": "User001",
+      "actual": "no",
+      "pred": "no"
+    },
+    {
+      "path": "Videos/User001/Pain__session102__clip019.mp4",
+      "signer": "User001",
+      "actual": "pain",
+      "pred": "pain"
+    },
+    {
+      "path": "Videos/User001/Please__session104__clip016.mp4",
+      "signer": "User001",
+      "actual": "please",
+      "pred": "please"
+    },
+    {
+      "path": "Videos/User001/Thankyou__session122__clip016.mp4",
+      "signer": "User001",
+      "actual": "thankyou",
+      "pred": "thankyou"
+    },
+    {
+      "path": "Videos/User001/Wait__session100__clip006.mp4",
+      "signer": "User001",
+      "actual": "wait",
+      "pred": "wait"
+    },
+    {
+      "path": "Videos/User001/Water__session117__clip006.mp4",
+      "signer": "User001",
+      "actual": "water",
+      "pred": "water"
+    },
+    {
+      "path": "Videos/User001/Yes__session105__clip014.mp4",
+      "signer": "User001",
+      "actual": "yes",
+      "pred": "yes"
+    },
+    {
+      "path": "Videos/User002/Doctor__session158__clip007.mp4",
+      "signer": "User002",
+      "actual": "doctor",
+      "pred": "doctor"
+    },
+    {
+      "path": "Videos/User002/Goodmorning__session163__clip002.mp4",
+      "signer": "User002",
+      "actual": "goodmorning",
+      "pred": "goodmorning"
+    },
+    {
+      "path": "Videos/User002/Hello__session159__clip015.mp4",
+      "signer": "User002",
+      "actual": "hello",
+      "pred": "hello"
+    },
+    {
+      "path": "Videos/User002/Help__session155__clip011.mp4",
+      "signer": "User002",
+      "actual": "help",
+      "pred": "help"
+    },
+    {
+      "path": "Videos/User002/Medicine__session163__clip005.mp4",
+      "signer": "User002",
+      "actual": "medicine",
+      "pred": "medicine"
+    },
+    {
+      "path": "Videos/User002/No__session161__clip025.mp4",
+      "signer": "User002",
+      "actual": "no",
+      "pred": "no"
+    },
+    {
+      "path": "Videos/User002/Pain__session177__clip027.mp4",
+      "signer": "User002",
+      "actual": "pain",
+      "pred": "pain"
+    },
+    {
+      "path": "Videos/User002/Please__session106__clip004.mp4",
+      "signer": "User002",
+      "actual": "please",
+      "pred": null
+    },
+    {
+      "path": "Videos/User002/Thankyou__session128__clip004.mp4",
+      "signer": "User002",
+      "actual": "thankyou",
+      "pred": null
+    },
+    {
+      "path": "Videos/User002/Wait__session135__clip008.mp4",
+      "signer": "User002",
+      "actual": "wait",
+      "pred": "wait"
+    },
+    {
+      "path": "Videos/User002/Water__session158__clip023.mp4",
+      "signer": "User002",
+      "actual": "water",
+      "pred": "water"
+    },
+    {
+      "path": "Videos/User002/Yes__session140__clip009.mp4",
+      "signer": "User002",
+      "actual": "yes",
+      "pred": "yes"
+    },
+    {
+      "path": "Videos/User011/Doctor__session170__clip006.mp4",
+      "signer": "User011",
+      "actual": "doctor",
+      "pred": "doctor"
+    },
+    {
+      "path": "Videos/User011/Goodmorning__session185__clip004.mp4",
+      "signer": "User011",
+      "actual": "goodmorning",
+      "pred": "goodmorning"
+    },
+    {
+      "path": "Videos/User011/Hello__session172__clip006.mp4",
+      "signer": "User011",
+      "actual": "hello",
+      "pred": "hello"
+    },
+    {
+      "path": "Videos/User011/Help__session159__clip001.mp4",
+      "signer": "User011",
+      "actual": "help",
+      "pred": "help"
+    },
+    {
+      "path": "Videos/User011/Medicine__session189__clip002.mp4",
+      "signer": "User011",
+      "actual": "medicine",
+      "pred": null
+    },
+    {
+      "path": "Videos/User011/No__session179__clip008.mp4",
+      "signer": "User011",
+      "actual": "no",
+      "pred": null
+    },
+    {
+      "path": "Videos/User011/Pain__session167__clip011.mp4",
+      "signer": "User011",
+      "actual": "pain",
+      "pred": "pain"
+    },
+    {
+      "path": "Videos/User011/Please__session135__clip022.mp4",
+      "signer": "User011",
+      "actual": "please",
+      "pred": "please"
+    },
+    {
+      "path": "Videos/User011/Thankyou__session119__clip002.mp4",
+      "signer": "User011",
+      "actual": "thankyou",
+      "pred": "thankyou"
+    },
+    {
+      "path": "Videos/User011/Wait__session125__clip008.mp4",
+      "signer": "User011",
+      "actual": "wait",
+      "pred": null
+    },
+    {
+      "path": "Videos/User011/Water__session127__clip006.mp4",
+      "signer": "User011",
+      "actual": "water",
+      "pred": "water"
+    },
+    {
+      "path": "Videos/User011/Yes__session133__clip016.mp4",
+      "signer": "User011",
+      "actual": "yes",
+      "pred": "yes"
+    },
+    {
+      "path": "Videos/User001/Accident__session118__clip015.mp4",
+      "signer": "User001",
+      "actual": "accident",
+      "pred": "help"
+    },
+    {
+      "path": "Videos/User001/Adult__session113__clip002.mp4",
+      "signer": "User001",
+      "actual": "adult",
+      "pred": null
+    },
+    {
+      "path": "Videos/User001/Bath__session125__clip008.mp4",
+      "signer": "User001",
+      "actual": "bath",
+      "pred": "water"
+    },
+    {
+      "path": "Videos/User001/Before__session105__clip010.mp4",
+      "signer": "User001",
+      "actual": "before",
+      "pred": null
+    },
+    {
+      "path": "Videos/User001/Close__session105__clip021.mp4",
+      "signer": "User001",
+      "actual": "close",
+      "pred": null
+    },
+    {
+      "path": "Videos/User001/Cure__session124__clip005.mp4",
+      "signer": "User001",
+      "actual": "cure",
+      "pred": null
+    },
+    {
+      "path": "Videos/User001/Dance__session111__clip008.mp4",
+      "signer": "User001",
+      "actual": "dance",
+      "pred": null
+    },
+    {
+      "path": "Videos/User001/Evening__session104__clip022.mp4",
+      "signer": "User001",
+      "actual": "evening",
+      "pred": "please"
+    },
+    {
+      "path": "Videos/User002/Accident__session159__clip024.mp4",
+      "signer": "User002",
+      "actual": "accident",
+      "pred": null
+    },
+    {
+      "path": "Videos/User002/Adult__session181__clip020.mp4",
+      "signer": "User002",
+      "actual": "adult",
+      "pred": null
+    },
+    {
+      "path": "Videos/User002/Bath__session149__clip009.mp4",
+      "signer": "User002",
+      "actual": "bath",
+      "pred": null
+    },
+    {
+      "path": "Videos/User002/Before__session177__clip017.mp4",
+      "signer": "User002",
+      "actual": "before",
+      "pred": null
+    },
+    {
+      "path": "Videos/User002/Close__session141__clip032.mp4",
+      "signer": "User002",
+      "actual": "close",
+      "pred": "thankyou"
+    },
+    {
+      "path": "Videos/User002/Cure__session162__clip033.mp4",
+      "signer": "User002",
+      "actual": "cure",
+      "pred": null
+    },
+    {
+      "path": "Videos/User002/Dance__session160__clip007.mp4",
+      "signer": "User002",
+      "actual": "dance",
+      "pred": null
+    },
+    {
+      "path": "Videos/User002/Evening__session145__clip015.mp4",
+      "signer": "User002",
+      "actual": "evening",
+      "pred": "please"
+    },
+    {
+      "path": "Videos/User011/Accident__session172__clip014.mp4",
+      "signer": "User011",
+      "actual": "accident",
+      "pred": null
+    },
+    {
+      "path": "Videos/User011/Adult__session145__clip005.mp4",
+      "signer": "User011",
+      "actual": "adult",
+      "pred": null
+    },
+    {
+      "path": "Videos/User011/Bath__session230__clip000.mp4",
+      "signer": "User011",
+      "actual": "bath",
+      "pred": null
+    },
+    {
+      "path": "Videos/User011/Before__session142__clip024.mp4",
+      "signer": "User011",
+      "actual": "before",
+      "pred": null
+    },
+    {
+      "path": "Videos/User011/Close__session135__clip024.mp4",
+      "signer": "User011",
+      "actual": "close",
+      "pred": null
+    },
+    {
+      "path": "Videos/User011/Cure__session183__clip006.mp4",
+      "signer": "User011",
+      "actual": "cure",
+      "pred": null
+    },
+    {
+      "path": "Videos/User011/Dance__session172__clip032.mp4",
+      "signer": "User011",
+      "actual": "dance",
+      "pred": null
+    },
+    {
+      "path": "Videos/User011/Evening__session144__clip016.mp4",
+      "signer": "User011",
+      "actual": "evening",
+      "pred": "please"
+    }
+  ],
+  "repetition": {
+    "correct": 2,
+    "wrong": 0,
+    "retry": 0,
+    "total": 2,
+    "accepted": 2,
+    "accepted_accuracy": 1.0,
+    "first_attempt": 1.0,
+    "false_accept": 0,
+    "unknown": 0,
+    "unknown_rate": null,
+    "unmatched": 0,
+    "rejected": 0,
+    "extra": 0,
+    "duplicates": 0,
+    "premature": 0,
+    "latency_s_p50_p95": [
+      0.337666666666667,
+      0.3376666666666672
+    ],
+    "cached_frames": 124,
+    "reference_intervals": [
+      [
+        1.5196555555555555,
+        2.9382111111111113
+      ],
+      [
+        7.289288888888889,
+        8.707844444444444
+      ]
+    ],
+    "emissions": [
+      [
+        1.5196555555555555,
+        2.9382111111111113,
+        3.275877777777778,
+        "doctor"
+      ],
+      [
+        7.289288888888889,
+        8.707844444444444,
+        9.04551111111111,
+        "doctor"
+      ]
+    ],
+    "simulated_blank_frames": 14,
+    "cached_fps": 310.6872580793014,
+    "rows": [
+      {
+        "path": "Videos/User001/Doctor__session122__clip024.mp4",
+        "signer": "User001",
+        "actual": "doctor",
+        "pred": "doctor",
+        "matched": true
+      },
+      {
+        "path": "Videos/User001/Doctor__session122__clip024.mp4",
+        "signer": "User001",
+        "actual": "doctor",
+        "pred": "doctor",
+        "matched": true
+      }
+    ]
+  }
+}
