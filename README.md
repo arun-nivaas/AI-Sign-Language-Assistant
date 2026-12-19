@@ -10,6 +10,12 @@ This repository contains the source code and offline voice clips. Camera recogni
 2. Place the two MediaPipe files listed under [Sources and terms](#sources-and-terms) in `assets/`. Verify them with `sha256sum -c config/assets.sha256`.
 3. Restore `models/active.json` and the corresponding `models/runs/<id>/` directory from your local release. Without a compatible model the app displays a warning. Training and integration tests also require local data. Run `uv run python scripts/restore_manifests.py` before running the unit tests or fetching data to rebuild missing CSV indexes from the split report.
 
+## Streamlit Community Cloud
+
+Use Python 3.11, branch `main`, and entry point `app.py`. Streamlit installs OpenCV's native Linux dependencies from the root `packages.txt`. Keep the locked OpenCV package because MediaPipe also depends on it.
+
+The public checkout shows setup instructions without loading OpenCV when the recognition files are absent. Live capture uses the Streamlit server's webcam. Run locally for webcam access. No webcam frames are sent to a cloud server.
+
 ## Run locally
 
 From the project root on this laptop, use the installed environment with no network.

@@ -173,3 +173,18 @@ def test_archived_examples():
     for x in examples:
         assert sha(ROOT / "assets/examples" / x["file"]) == x["sha256"]
         assert int(x["frames"]) > 5
+
+
+def test_source_only_startup(monkeypatch, tmp_path):
+    """A source deployment must render without loading the native camera stack."""
+    import sys
+    from streamlit.testing.v1 import AppTest
+
+    monkeypatch.setitem(sys.modules, "cv2", None)
+    from isl import ui
+
+    monkeypatch.setattr(ui, "ROOT", tmp_path)
+    app = AppTest.from_file(str(ROOT / "app.py")).run()
+    assert not app.exception
+    assert app.warning and "trained model" in app.warning[0].value
+    assert not app.button

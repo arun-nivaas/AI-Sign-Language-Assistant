@@ -5,8 +5,7 @@ import cv2
 import streamlit as st
 from isl import V
 from isl.splits import rows
-from isl import ui
-from isl.camera import Camera
+from isl import camera, ui
 
 
 class PublicCapture:
@@ -36,11 +35,7 @@ class PublicCapture:
         self.file.release()
 
 
-def fake_camera(model, *, index):
-    return Camera(model, open_camera=PublicCapture, index=index)
-
-
 if __name__ == "__main__":
-    ui.Camera = fake_camera
+    camera.open_local = PublicCapture
     st.caption("TEST ONLY · Public ISL500 video · Camera hardware disabled")
     ui.main()

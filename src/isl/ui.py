@@ -2,11 +2,8 @@ import base64
 from functools import cache
 from pathlib import Path
 
-import cv2
 import streamlit as st
 from . import ROOT, L
-from .camera import Camera
-from .runtime import LocalRuntime
 
 
 APP_TITLE = "AI Sign Language Assistant"
@@ -25,15 +22,21 @@ def clear():
     show_spinner="Loading offline recognition…",
 )
 def load(version):
+    from .runtime import LocalRuntime
+
     return LocalRuntime()
 
 
 def start(model):
+    from .camera import Camera
+
     clear()
     st.session_state.cam = Camera(model, index=0)
 
 
 def display_preview(image):
+    import cv2
+
     # Inline only. No media URL, file, st.image cache or externally loaded asset.
     ok, data = cv2.imencode(".jpg", image, [cv2.IMWRITE_JPEG_QUALITY, 82])
     if not ok:
@@ -168,6 +171,12 @@ HAND = f'<img alt="" src="data:image/svg+xml;base64,{_HAND_DATA}">'
 def main():
     st.set_page_config(page_title=APP_TITLE, layout="wide")
     st.html(Path(__file__).with_name("ui.css"))
+    active = ROOT / "models/active.json"
+    installed = active.is_file() and all(
+        (ROOT / path).is_file()
+        for path in ("assets/hand_landmarker.task", "assets/pose_landmarker_lite.task")
+    )
+    status = "Offline mode" if installed else "Setup required"
     st.html(f"""
         <div class="masthead">
             <div class="mark">{HAND}</div>
@@ -175,11 +184,25 @@ def main():
                 <h1>{APP_TITLE}</h1>
                 <span>See your signs become words on screen.</span>
             </div>
-            <span class="status">Offline mode</span>
+            <span class="status">{status}</span>
         </div>
     """)
+    if not installed:
+        st.warning("Live recognition needs the trained model and both MediaPipe trackers.")
+        st.markdown(
+            "This version uses the camera on the computer running Streamlit. "
+            "To sign with your webcam, [follow the local setup instructions]"
+            "(https://github.com/arun-nivaas/AI-Sign-Language-Assistant#before-running-a-fresh-checkout)."
+        )
+        return
     try:
-        model = load((ROOT / "models/active.json").read_text())
+        model = load(active.read_text())
+    except (ImportError, OSError):
+        st.error(
+            "Recognition could not start. Check the Python environment, the Linux "
+            "libraries in packages.txt, and access to the model files."
+        )
+        return
     except Exception:
         st.warning(
             "Model unavailable. Verify assets, train and freeze a compatible model first."
