@@ -2,23 +2,21 @@
 
 Experimental local recognition of isolated Indian Sign Language words. Use for academic demonstrations only. Check every result with the signer. Never rely on this for interpreting medical or emergency communication. See [the readiness report](reports/readiness.md) before use.
 
-## Before running a fresh checkout
-
-This repository contains the source code and offline voice clips. Camera recognition runs on the computer hosting Streamlit. The dataset, trained model, and MediaPipe binaries stay outside Git.
-
-1. Install Python 3.11 and uv, then run `uv sync --locked` in the project directory.
-2. Place the two MediaPipe files listed under [Sources and terms](#sources-and-terms) in `assets/`. Verify them with `sha256sum -c config/assets.sha256`.
-3. Restore `models/active.json` and the corresponding `models/runs/<id>/` directory from your local release. Without a compatible model the app displays a warning. Training and integration tests also require local data. Run `uv run python scripts/restore_manifests.py` before running the unit tests or fetching data to rebuild missing CSV indexes from the split report.
-
 ## Streamlit Community Cloud
 
-Use Python 3.11, branch `main`, and entry point `app.py`. Streamlit installs OpenCV's native Linux dependencies from the root `packages.txt`. Keep the locked OpenCV package because MediaPipe also depends on it.
+Deploy branch `main` with Python 3.11 and entry point `app.py`. Open the HTTPS app directly in a current browser with WebGL enabled. Choose **Enable camera** and grant camera permission. The first start downloads MediaPipe Tasks Vision from jsDelivr and two trackers from Google Storage. These hosts receive normal file requests. Video frames, landmarks and predictions stay in the browser. Switching tabs stops capture.
 
-The public checkout shows setup instructions without loading OpenCV when the recognition files are absent. Live capture uses the Streamlit server's webcam. Run locally for webcam access. No webcam frames are sent to a cloud server.
+**Browser mode** uses the active ensemble exported to `src/isl/browser/` plus the bundled English voice clips. No model secrets, server camera, microphone or training videos are needed. The app uses **Offline mode** automatically when the local Keras model pointer and both tracker files are present. The Linux packages in `packages.txt` support the native OpenCV dependency.
+
+## Before running a fresh checkout
+
+Install Python 3.11 and uv, then run `uv sync --locked`. A fresh checkout runs in browser mode. For offline operation on your own computer, place the two MediaPipe files listed under [Sources and terms](#sources-and-terms) in `assets/`, verify them with `sha256sum -c config/assets.sha256`, and restore `models/active.json` and its `models/runs/<id>/` directory from your local release. Keep this native setup on loopback.
+
+Run `uv run python scripts/restore_manifests.py` before running unit tests or fetching data to rebuild the CSV indexes. Training and integration tests require additional local data. To regenerate the browser weights from the compatible 86-feature ensemble, run `uv run python scripts/export_browser.py`. With Node and the validation data installed, `uv run pytest -m integration tests/test_browser_model.py` checks the browser features and probabilities against the Python model.
 
 ## Run locally
 
-From the project root on this laptop, use the installed environment with no network.
+From the project root, use the installed environment. Browser mode needs network access to initialise tracking.
 
 ```bash
 uv run --offline --no-sync streamlit run app.py --server.address 127.0.0.1 --server.port 8510 --browser.gatherUsageStats false
@@ -28,7 +26,7 @@ Open http://127.0.0.1:8510 on the same laptop. If another tab is using the webca
 
 The app opens with the camera off.
 
-1. Choose **Enable camera** to open the default webcam. The preview should move next to the recognition status. The Python app requests the local device directly through OpenCV, so there is no browser camera prompt.
+1. Choose **Enable camera** to open the default webcam. The preview should move next to the recognition status. Offline mode opens the local device directly through OpenCV. Browser mode requests camera permission.
 2. Face the camera with your shoulders and hands visible. **Mirror view** affects only the preview. **Hand outlines** shows the landmarks when tracking succeeds.
 3. Start with your hands lowered. Make one supported sign over about one to two seconds. Lower your hands for at least half a second and wait for the result. No per-sign button is required. Confirm the result with the signer.
 4. Recognised words appear in green. **Voice output** plays each word aloud in English by default. Turn it off for silent recognition. If your browser blocks automatic playback, allow sound for the local app.
@@ -50,7 +48,7 @@ The app includes offline speech clips for all 12 words. To regenerate them after
 
 The model weights and original command-line evaluation remain frozen. See [retry checks](reports/retry_checks.md) for validation results and limitations.
 
-The current frame is rendered in the local browser over loopback. A separate local process runs MediaPipe and the frozen Keras model over private memory pipes. The single-frame queue and latest tracked observation are transient. No recording, live data files, external inference, analytics or cloud speech. Do not expose the app through a public URL or proxy. Stop before leaving. A missing browser heartbeat stops capture after about five seconds.
+In offline mode, the current frame is rendered in the local browser over loopback. A separate local process runs MediaPipe and the frozen Keras model over private memory pipes. The single-frame queue and latest tracked observation are transient. No recording, live data files, external inference, analytics or cloud speech. Do not expose offline mode through a public URL or proxy. Stop before leaving. A missing browser heartbeat stops capture after about five seconds.
 
 ## Install and reproduce
 

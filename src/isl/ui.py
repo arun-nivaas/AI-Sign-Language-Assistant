@@ -1,4 +1,5 @@
 import base64
+import json
 from functools import cache
 from pathlib import Path
 
@@ -168,6 +169,33 @@ _HAND_DATA = base64.b64encode(_HAND_SVG.encode()).decode("ascii")
 HAND = f'<img alt="" src="data:image/svg+xml;base64,{_HAND_DATA}">'
 
 
+BROWSER = Path(__file__).with_name("browser")
+
+
+@cache
+def browser_component():
+    def read(name):
+        return (BROWSER / name).read_text()
+
+    return st.components.v2.component(
+        "isl_camera",
+        html=read("camera.html").replace("HAND_ICON", HAND),
+        css=read("camera.css"),
+        js="\n".join(read(f"{name}.js") for name in ("model", "features", "recognition", "camera")),
+    )
+
+
+@cache
+def browser_data():
+    model = json.loads((BROWSER / "model.json").read_text())
+    model["votes"] = [json.loads((BROWSER / f"vote{i}.json").read_text()) for i in range(6)]
+    clips = {
+        key: "data:audio/wav;base64," + base64.b64encode(voice_clip(key)).decode()
+        for key in model["labels"]
+    }
+    return {"model": model, "clips": clips}
+
+
 def main():
     st.set_page_config(page_title=APP_TITLE, layout="wide")
     st.html(Path(__file__).with_name("ui.css"))
@@ -176,7 +204,7 @@ def main():
         (ROOT / path).is_file()
         for path in ("assets/hand_landmarker.task", "assets/pose_landmarker_lite.task")
     )
-    status = "Offline mode" if installed else "Setup required"
+    status = "Offline mode" if installed else "Browser mode"
     st.html(f"""
         <div class="masthead">
             <div class="mark">{HAND}</div>
@@ -188,12 +216,13 @@ def main():
         </div>
     """)
     if not installed:
-        st.warning("Live recognition needs the trained model and both MediaPipe trackers.")
-        st.markdown(
-            "This version uses the camera on the computer running Streamlit. "
-            "To sign with your webcam, [follow the local setup instructions]"
-            "(https://github.com/arun-nivaas/AI-Sign-Language-Assistant#before-running-a-fresh-checkout)."
-        )
+        with st.container(key="preview"):
+            browser_component()(key="browser_camera", data=browser_data())
+            st.caption(
+                ":material/lock: Video stays in your browser. Tracking files load from "
+                "jsDelivr and Google when you enable the camera."
+            )
+        st.caption("AI can make mistakes. Confirm each word with the signer.")
         return
     try:
         model = load(active.read_text())

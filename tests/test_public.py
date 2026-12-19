@@ -63,7 +63,7 @@ def test_app():
         assert not a.selectbox
         assert "cam" not in a.session_state
     else:
-        assert a.warning
+        assert a.get("bidi_component")
 
 
 def test_privacy(monkeypatch, tmp_path):
@@ -186,5 +186,5 @@ def test_source_only_startup(monkeypatch, tmp_path):
     monkeypatch.setattr(ui, "ROOT", tmp_path)
     app = AppTest.from_file(str(ROOT / "app.py")).run()
     assert not app.exception
-    assert app.warning and "trained model" in app.warning[0].value
+    assert app.get("bidi_component") and not app.warning
     assert not app.button

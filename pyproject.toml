@@ -15,4 +15,4 @@ addopts="-m 'not integration'"
 markers=["integration: public data checks"]
 
 [tool.setuptools.package-data]
-isl = ["ui.css", "voice/*.wav"]
+isl = ["ui.css", "voice/*.wav", "browser/*"]

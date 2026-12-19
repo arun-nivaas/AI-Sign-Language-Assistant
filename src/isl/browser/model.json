@@ -1,0 +1,23 @@
+{
+  "source": "isl500-ensemble-86-0-1797567231907967112",
+  "labels": {
+    "hello": "Hello",
+    "thankyou": "Thank You",
+    "please": "Please",
+    "help": "Help",
+    "yes": "Yes",
+    "no": "No",
+    "water": "Water",
+    "doctor": "Doctor",
+    "wait": "Wait",
+    "goodmorning": "Good Morning",
+    "pain": "Pain",
+    "medicine": "Medicine"
+  },
+  "gate": [
+    0.7,
+    0.05
+  ],
+  "mean": "AAAAAAAAAAAAAAAAPpRKPRSMNL5abIe8IZ7dPbDHur6ZfSO9P0UgPi6V+L7ryoW9bDE4PtuSDb8my7W9asfhPd+3B7+WSmy95Es2Pn6KLL+5Kde9aAxCPoOFL78pqAW+rGxCPvIDMr9XHRO+DRzbPQ3Y876bYpq9xVoxPtCdIL+7M/a9I4g2PjvIIb8icQq+StUvPrmrI79QTRK+yuPPPbD4y77IT8G9dqkmPnxZB790RQu+tuUrPtKZBL8IIQy+/vEjPgwUBL97Ggi+v2bBPaXwnb4oIuq9BLMSPjcQ0b4GqBG+FMMZPiTYz77V+gy+tkQWPrzCz76P8AW+3z4yP26IUT/f80E/z/okP8PnDz/lgbU+9vYRPuh9JT577iM+/9qTPqX8yj5x/8s+sBO9PhSilT7lgbU+ZzrSPqOL4z6y8+4+XkrUvp9OHT47B3s/l7cSPF9A8zs=",
+  "std": "zcxMPc3MTD3NzEw9fVrdPc/c/j3NzEw9Was8PnnwTj6zr5M9QrFrPlkSiT7/6cI9IACGPsDzqj59ifA9kcA2Pnn4ZD4dNcA90bR0PjG9fj4+N/c92k18Ptl1jj4+Owg+get/PnrSoz7lARA+eN4iPuVXZz4AIrM9cSVqPk8NiT7BYOk9rsFoPh8ymj4/EPI9OARmPn3Osj5qqPk9BQAmPmdJcj7j3Kg9efZiPjJkkD5Ga9g9qeVePnx/nD5xwdc9iQBbPmgrtD53oNY9tiE+Pn4Fgz4n0Kk95UFePnUVlz6ZYMs92mdaPjUPmz6akc89LLFZPvXtpj4iSNQ9N0FwPuf9bz6dUYk+zfOLPkbwYz5P/1U+uZDvPZ/LDD5WCaw9MZjnPZOSQj4I7mg+2zFdPsS9Jz5P/1U+Z912PpwzdD6RnIw+HlfRPqoaCT+gMIM+3OyDPcl+cD0="
+}

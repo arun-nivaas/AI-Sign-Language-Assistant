@@ -1,0 +1,23 @@
+<section id="panel">
+  <div id="off">
+    <small>Camera off</small>
+    HAND_ICON
+    <strong>Ready to sign?</strong>
+    Enable your camera and make one sign at a time.
+    <div id="message" role="status"></div>
+  </div>
+  <div id="live">
+    <div id="feed" class="mirror"><video id="video" muted playsinline></video><canvas id="outline"></canvas></div>
+    <div aria-live="polite">
+      <strong id="state">Ready</strong>
+      <div id="word"></div>
+      <span id="hint">Start with your hands down, then make one sign.</span>
+    </div>
+  </div>
+  <button id="enable">Enable camera</button>
+  <div id="settings">
+    <label><input type="checkbox" id="mirror" checked>Mirror view</label>
+    <label><input type="checkbox" id="outlines">Hand outlines</label>
+    <label><input type="checkbox" id="voice" checked>Voice output</label>
+  </div>
+</section>
